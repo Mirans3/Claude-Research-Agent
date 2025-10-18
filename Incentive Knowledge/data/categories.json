@@ -1,0 +1,18 @@
+{
+  "RWA": [
+    "credit",
+    "treasuries",
+    "real estate"
+  ],
+  "DeAI": [
+    "compute markets",
+    "inference",
+    "agents",
+    "identity"
+  ],
+  "DeFi": [
+    "lending",
+    "dex",
+    "derivatives"
+  ]
+}

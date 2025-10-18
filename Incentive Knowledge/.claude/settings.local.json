@@ -1,0 +1,4 @@
+{
+  "model_preference": "claude-3.5-sonnet",
+  "max_output_tokens": 4000
+}

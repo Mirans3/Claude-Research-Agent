@@ -1,0 +1,7 @@
+[project]
+name = "agentic-research"
+version = "0.1.0"
+description = "Small helpers for research workflow"
+requires-python = ">=3.10"
+
+[tool.uv]
